@@ -19,7 +19,7 @@ public class ExchangeRate {
 	@Id
 	@GeneratedValue(strategy = GenerationType.IDENTITY)
 	@JsonIgnore
-	private Long id;
+	private transient Long id;
 
 	/**
 	 * 幣別代碼，"USD", "EUR", "GBP"
@@ -51,7 +51,7 @@ public class ExchangeRate {
 	@JoinColumn(name = "crypto_name")
 	@JsonBackReference
 	@JsonIgnore
-	private CryptoCurrency crypto;
+	private transient CryptoCurrency crypto;
 
 	public Long getId() {
 		return id;
