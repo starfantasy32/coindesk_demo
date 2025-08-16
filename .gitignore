@@ -1,0 +1,61 @@
+### Java ###
+*.class
+*.war
+*.ear
+*.jar
+*.log
+
+### Maven ###
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+
+### Gradle ###
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+gradle-app.setting
+
+### Eclipse / STS ###
+.project
+.classpath
+.settings/
+bin/
+.apt_generated/
+.springBeans
+.sts4-cache/
+
+### IntelliJ IDEA ###
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+*.swp
+
+### OS Files ###
+.DS_Store
+Thumbs.db
+
+### Logs & Temp ###
+logs/
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+
+### Spring Boot ###
+# Spring Boot devtools
+.spring-boot-devtools.properties
+# Local application configs
+application-*.yml
+application-*.yaml
+application-*.properties
+!application.properties
+!application.yml
